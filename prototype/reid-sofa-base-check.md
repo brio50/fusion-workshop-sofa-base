@@ -1,9 +1,9 @@
-# Check: reid-sofa-frame-demo
+# Check: reid-sofa-base
 
 ## Model
 
-- Date: 2026-12-23
-- Model version: 1, plus an unsaved change: the sofa's appearance is now green leather
+- Date: 2026-12-24
+- Model version: 2, no unsaved changes
 - Fusion: 2707.1.38
 - Units: inches
 
@@ -38,16 +38,15 @@
 | O-1.2 | PASS | The stretchers are at the same height as the aprons (2-1/2" to 4"), so the aprons hide them in elevation |
 | O-1.3 | PASS | 2-1/2" of leg shows below the aprons |
 | O-1.4 | PASS | The inner faces are vertical beside the aprons, then taper outward at 19.1°; none leans in |
-| O-2 | PASS | Wood: "Walnut" appearance (Fusion's material library has no walnut material). Hardware: Steel. |
+| O-2 | PASS | Wood: "Walnut" appearance; its physical material reads Steel (Fusion's material library has no walnut material). Hardware: "Steel - Satin" appearance, Steel material. |
 | O-3 | PASS | `Reference: Sofa`, 9 bodies, "Leather - Green" at opacity 0.35, 86" × 39", from 4" to 32" above the floor |
 
 ## 3D view
 
-[reid-sofa-frame-demo-3d.html](reid-sofa-frame-demo-3d.html): open it in any web browser to turn, zoom and pan the model, and to switch views, display modes and projection. Written by the plugin's `viewer.py`: 35 bodies, 6,380 triangles, 415 KB.
+[reid-sofa-base-3d.html](reid-sofa-base-3d.html): open it in any web browser to turn, zoom and pan the model, and to switch views, display modes and projection. Written by the plugin's `viewer.py`: 35 bodies, 6,380 triangles, 415 KB.
 
 ### What Claude's screenshots showed
 
-- Iso, top right: the see-through sofa on the base.
-- Front: splayed legs, flush aprons, stretchers hidden.
-- Bottom: two stretchers with equal gaps, four gussets notched around the legs.
-- Corner from below: the gusset, bolt head and washers, and the leg's straight section above the taper.
+- Iso, top right: the see-through sofa on the base frame.
+- Bottom: two stretchers with equal gaps, a gusset in each corner, a bolt at each gusset.
+- Front: the base under the sofa; Fusion's joint symbols cover the legs, so the splay was measured, not seen.

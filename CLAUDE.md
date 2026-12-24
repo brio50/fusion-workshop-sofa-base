@@ -12,7 +12,7 @@ Walnut leg base for an 86" DWR Reid sofa, modelled in Autodesk Fusion with the f
   - The saved DWR and dimensions.com pages (`*.html`) are kept locally and git-ignored, not published.
 - `prototype/`: the latest check of the design model and its 3D view (`*-3d.html`, opens in any browser), both written by the plugin.
 - `production/`: the parts list, written by the plugin.
-- `README.md` is for people: what the project is, that it is the fusion-workshop plugin's companion and first example, links to the brief and the plugin's docs, and the before-cutting list. No design content: it points to `brief.md` (DRY).
+- `README.md` is for people: what the project is, that it is the fusion-workshop plugin's first example, then one section per stage naming what that stage produced here, with a link to the plugin's page on how the stage works. No design content and no process: it points to `brief.md` and to the plugin's docs (DRY).
 - `CHANGELOG.md`: Keep a Changelog, SemVer.
 - All markdown uses nested sections (`##` → `###` → `####`), not long runs of sibling headings. The owner dislikes flat layouts.
 
@@ -25,12 +25,12 @@ Walnut leg base for an 86" DWR Reid sofa, modelled in Autodesk Fusion with the f
 ### Fusion designs
 
 - **The old design, `reid-sofa-frame`:** an earlier Fusion model of this base, made before the plugin. It was the yardstick for the new model, part by part (done, 2026-12-23). Read it only, and only when the owner has opened it.
-- **The new design model, `reid-sofa-frame-demo`:** built with `/fusion-workshop:concept` on 2026-12-23 and saved by the owner as version 1. One gusset part used 4 times (owner's decision, 2026-12-23).
+- **The new design model, `reid-sofa-base`:** built with `/fusion-workshop:concept` on 2026-12-23 and saved by the owner; version 2 as of 2026-12-24. One gusset part used 4 times (owner's decision, 2026-12-23).
 
 ### Status
 
 - The sofa's specs are in `concept/brief.md`; the inserts are not measured yet (its Unknowns), so the bolt positions are placeholders.
-- Version `0.1.0.dev0`, unreleased. Remote `origin` is `https://github.com/brio50/fusion-workshop-sofa-base.git`, public.
+- Version `0.1.0`, released 2026-12-24. Remote `origin` is `https://github.com/brio50/fusion-workshop-sofa-base.git`, public.
 - The brief is settled (owner, 2026-12-23). O-1.3 and O-1.4 stay objectives: they are about the look, and the leg shape in Design meets them.
 
 ### Next steps
@@ -47,7 +47,7 @@ Done on 2026-12-23: Concept, Prototype (check in `prototype/`), the comparison w
 
 1. Run the plugin's check and report it. Look at the screenshots.
 2. Report each requirement and objective in `concept/brief.md`.
-3. Keep `CHANGELOG.md` in step. Until 0.1.0 is released, `[Unreleased]` has only `Added` and describes the project as it is now: rewrite the list instead of adding history entries.
+3. Keep `CHANGELOG.md` in step: changes since 0.1.0 go under `[Unreleased]`, in Keep a Changelog's sections.
 4. Update `concept/brief.md` and these notes if anything changed.
 
 ### Fusion documents and tools
