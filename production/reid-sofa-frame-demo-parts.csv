@@ -1,0 +1,10 @@
+kind,name,count,thickness,width,length,units
+part,"Apron, front and back",2,3/4,1-1/2,78,in
+part,"Apron, sides",2,3/4,1-1/2,31,in
+part,Gusset,4,3/4,3-3/8,7-13/16,in
+part,Leg,4,2,2,4,in
+part,Stretcher,2,1-1/2,1-1/2,32-1/2,in
+hardware,5/16 flat washer,4,,,,
+hardware,5/16 lock washer,4,,,,
+hardware,5/16-18 x 1-1/4 hex bolt,4,,,,
+source,2707.1.38,1,,,,
