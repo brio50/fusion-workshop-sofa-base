@@ -12,7 +12,7 @@ The [brief](concept/brief.md): requirements, objectives and what is still unknow
 
 ### [Prototype](https://brio50.github.io/fusion-workshop/workflow/prototype.html)
 
-The design model's latest [check](prototype/reid-sofa-base-check.md), and a 3D view to download and open in a browser (`prototype/reid-sofa-base-3d.html`).
+The design model's latest [check](prototype/reid-sofa-base-check.md), and its [3D view](https://brio50.github.io/fusion-workshop-sofa-base/prototype/reid-sofa-base-3d.html), live in the browser.
 
 ### [Production](https://brio50.github.io/fusion-workshop/workflow/production.html)
 

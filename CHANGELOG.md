@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- The README links to the 3D view, published with GitHub Pages (`README.md`).
+
 ## [0.1.0] - 2026-12-24
 
 ### Added
@@ -17,4 +23,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The fusion-workshop plugin, installed from GitHub for this project (`.claude/settings.json`).
 - Docs: README, CLAUDE.md and this changelog.
 
+[Unreleased]: https://github.com/brio50/fusion-workshop-sofa-base/compare/0.1.0...HEAD
 [0.1.0]: https://github.com/brio50/fusion-workshop-sofa-base/releases/tag/0.1.0
