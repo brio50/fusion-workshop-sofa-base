@@ -1,28 +1,23 @@
-# Reid Sofa (86") - Walnut Leg Base
+# Walnut Leg Base for the DWR Reid 86" Sofa
 
-A solid-walnut base frame to replace the 1" block legs on an 86" DWR Reid sofa.
+A solid-walnut base frame to replace the sofa's 1" block legs.
 
-## About the project
+## A fusion-workshop example
 
-This project is the companion to the [fusion-workshop](https://github.com/brio50/fusion-workshop) plugin for Claude Code, and its first real example. Claude models the base in Autodesk Fusion through the plugin, following its workflow: Concept → Prototype → Production.
+The first example project for the [fusion-workshop](https://github.com/brio50/fusion-workshop) plugin for Claude Code, following its workflow: Concept > Prototype > Production. Made with fusion-workshop [0.1.1](https://github.com/brio50/fusion-workshop/blob/main/CHANGELOG.md), whose Production makes only the parts list; later versions may add more.
 
-- **The design:** [concept/brief.md](concept/brief.md) holds everything: the concept images, the sofa's specs and where each number comes from, the requirements, what is still unknown, and the sizes and parts.
-- **Changes:** [CHANGELOG.md](CHANGELOG.md).
+### [Concept](https://brio50.github.io/fusion-workshop/workflow/concept.html)
 
-## Before cutting
+The [brief](concept/brief.md): requirements, objectives and what is still unknown.
 
-- [ ] Settle the brief's [Unknowns](concept/brief.md#unknowns).
-- [ ] Make the shop drawing by hand in Fusion from the saved model, with detail views of the corner and the leg.
+### [Prototype](https://brio50.github.io/fusion-workshop/workflow/prototype.html)
 
-## Working on it
+The design model's latest [check](prototype/reid-sofa-base-check.md), and a 3D view to download and open in a browser (`prototype/reid-sofa-base-3d.html`).
 
-1. Set up Fusion and Claude Code as the plugin's [Setup](https://github.com/brio50/fusion-workshop/blob/main/docs/setup.md) page says.
-2. Until the plugin is published, install it from a local clone, for this project only:
+### [Production](https://brio50.github.io/fusion-workshop/workflow/production.html)
 
-   ```sh
-   claude plugin marketplace add <path to your fusion-workshop clone>
-   claude plugin install fusion-workshop@fusion-workshop --scope project
-   ```
+The [parts list](production/reid-sofa-base-parts.csv).
 
-   This project's `.claude/settings.json` turns it on.
-3. Follow the plugin's [Workflow](https://github.com/brio50/fusion-workshop/blob/main/docs/workflow/index.md). Each stage has a folder here: `concept/` (what the design comes from), `prototype/` (the latest check of the saved model) and `production/` (the parts list).
+## Setup
+
+See the plugin's [Setup](https://brio50.github.io/fusion-workshop/setup.html).
