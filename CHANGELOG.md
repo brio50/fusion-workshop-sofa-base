@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.1] - 2026-12-24
 
+### Added
+
+- A merge to main tags the newest version in the changelog (`tag.yml`).
+
 ### Changed
 
 - The README links to the 3D view, published with GitHub Pages (`README.md`).

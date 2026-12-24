@@ -14,6 +14,7 @@ Walnut leg base for an 86" DWR Reid sofa, modelled in Autodesk Fusion with the f
   - GitHub Pages publishes `main`'s root, so the 3D view on `main` is live at https://brio50.github.io/fusion-workshop-sofa-base/prototype/reid-sofa-base-3d.html, linked from the README.
 - `production/`: the parts list, written by the plugin.
 - `README.md` is for people: what the project is, that it is the fusion-workshop plugin's first example, then one section per phase naming what that phase produced here, with a link to the plugin's page on how the phase works. No design content and no process: it points to `brief.md` and to the plugin's docs (DRY).
+- `.github/workflows/tag.yml`: on a push to `main`, tags it with the newest version in `CHANGELOG.md` if that tag doesn't exist yet. The same file is in the plugin.
 - `CHANGELOG.md`: a human-readable record, one short line per change, naming its file where there is one. Keep a Changelog 1.1.0 and SemVer, in the same shape as the plugin's.
 - All markdown uses nested sections (`##` → `###` → `####`), not long runs of sibling headings. The owner dislikes flat layouts.
 
@@ -55,7 +56,7 @@ Walnut leg base for an 86" DWR Reid sofa, modelled in Autodesk Fusion with the f
 ### Git
 
 - Commit only when the owner asks. Never push: the owner pushes, opens pull requests, merges and makes releases. Don't rewrite pushed history.
-- Tags and releases are named without "v" (`0.1.0`), as the plugin's are.
+- Tags are named without "v" (`0.1.0`), as the plugin's are. `tag.yml` makes them when a merge brings a new version heading to the changelog; there are no GitHub releases.
 - Other Claude sessions may edit this repo at the same time: check `git status` and re-read a file before changing it.
 - `.gitattributes` sends `*.jpg` and `*.png` to Git LFS. A new binary file type needs `git lfs track "*.ext"` before its first commit.
 
