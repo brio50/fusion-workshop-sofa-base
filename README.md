@@ -20,4 +20,4 @@ The [parts list](production/reid-sofa-base-parts.csv).
 
 ## Setup
 
-See the plugin's [Setup](https://github.com/brio50/fusion-workshop/blob/main/docs/setup.md).
+See the plugin's [Setup](https://brio50.github.io/fusion-workshop/setup.html).
