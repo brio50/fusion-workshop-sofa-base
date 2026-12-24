@@ -45,7 +45,7 @@ To change the sizes, open Modify → Change Parameters in Fusion.
 
 ## 3D view
 
-[reid-sofa-base-3d.html](reid-sofa-base-3d.html): open it in any web browser to turn, zoom and pan the model, to switch views, display modes and projection, and to show or hide each component. Written by the plugin's `viewer.py` (0.1.1): 35 bodies, 6,380 triangles, 434 KB.
+[reid-sofa-base-3d.html](reid-sofa-base-3d.html): open it in any web browser to turn, zoom and pan the model, to switch views, display modes and projection, and to show or hide each component. Written by the plugin's `viewer.py` (0.1.2): 35 bodies, 6,380 triangles, 434 KB.
 
 ### What Claude's screenshots showed
 

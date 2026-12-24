@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - The README links to the 3D view, published with GitHub Pages (`README.md`).
+- Made with fusion-workshop 0.1.2 (`README.md`).
 
 ## [0.1.0] - 2026-12-24
 

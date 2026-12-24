@@ -4,7 +4,7 @@ A solid-walnut base frame to replace the sofa's 1" block legs.
 
 ## A fusion-workshop example
 
-The first example project for the [fusion-workshop](https://github.com/brio50/fusion-workshop) plugin for Claude Code, following its workflow: Concept > Prototype > Production. Made with fusion-workshop [0.1.1](https://github.com/brio50/fusion-workshop/blob/main/CHANGELOG.md), whose Production makes only the parts list; later versions may add more.
+The first example project for the [fusion-workshop](https://github.com/brio50/fusion-workshop) plugin for Claude Code, following its workflow: Concept > Prototype > Production. Made with fusion-workshop [0.1.2](https://github.com/brio50/fusion-workshop/blob/main/CHANGELOG.md), whose Production makes only the parts list; later versions may add more.
 
 ### [Concept](https://brio50.github.io/fusion-workshop/workflow/concept.html)
 
