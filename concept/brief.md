@@ -68,7 +68,7 @@ Requirements (R) **shall** hold; objectives (O) **should**, where possible. Chec
 ### Unknowns
 
 Until the inserts are measured, the bolt positions and count are placeholders.
-- The sofa's threaded inserts: where each one is, how many, and how deep the threads go. Then choose the bolt length: as designed, a 1-1/4" bolt reaches only about 7/16" into the insert (R-1.3, R-1.4).
+- The sofa's threaded inserts: where each one is, how many, and how deep the threads go. Then choose the bolt length: as designed, a 1-1/4" bolt reaches only about 3/8" into the insert (R-1.3, R-1.4).
 - The insert's minimum thread engagement (R-1.4): no authoritative figure yet. Ask DWR for its vendor's figure.
 - Flat + lock washers' thickness (about 1/8" total assumed).
 - The joinery: apron to leg, stretchers, gussets. Everything is butt-jointed for now, and cut lengths are net.
