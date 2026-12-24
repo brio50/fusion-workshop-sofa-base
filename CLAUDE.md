@@ -11,7 +11,7 @@ Walnut leg base for an 86" DWR Reid sofa, modelled in Autodesk Fusion with the f
   - `concept-render.jpg` and `concept-drawing.jpg`: the AI concept images. Design intent, not a spec.
   - The saved DWR and dimensions.com pages (`*.html`) are kept locally and git-ignored, not published.
 - `prototype/`: the latest check of the design model and its 3D view (`*-3d.html`, opens in any browser), both written by the plugin.
-  - GitHub Pages publishes `main`'s root, so the 3D view on `main` is live at https://brio50.github.io/fusion-workshop-sofa-base/prototype/reid-sofa-base-3d.html, linked from the README.
+  - GitHub Pages publishes `main`'s root, set in the repo's Settings → Pages (Deploy from a branch: `main`, `/`), with no workflow file: GitHub rebuilds it on every push to `main`. So the 3D view on `main` is live at https://brio50.github.io/fusion-workshop-sofa-base/prototype/reid-sofa-base-3d.html, linked from the README.
 - `production/`: the parts list, written by the plugin.
 - `README.md` is for people: what the project is, that it is the fusion-workshop plugin's first example, then one section per phase naming what that phase produced here, with a link to the plugin's page on how the phase works. No design content and no process: it points to `brief.md` and to the plugin's docs (DRY).
 - `.github/workflows/tag.yml`: on a push to `main`, tags it with the newest version in `CHANGELOG.md` if that tag doesn't exist yet. The plugin's copy also makes a GitHub release; this project has tags only.
