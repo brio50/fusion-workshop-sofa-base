@@ -58,7 +58,7 @@ Done on 2026-12-23: Concept, Prototype (check in `prototype/`), the comparison w
 
 ### Git
 
-- Commit and push only when the owner asks. Don't rewrite pushed history (no amend or force-push).
+- Commit only when the owner asks. Never push: the owner pushes, opens pull requests, merges and makes releases. Don't rewrite pushed history.
 - Tags and releases are named without "v" (`0.1.0`), as the plugin's are.
 - Other Claude sessions may edit this repo at the same time: check `git status` and re-read a file before changing it.
 - `.gitattributes` sends `*.jpg` and `*.png` to Git LFS. A new binary file type needs `git lfs track "*.ext"` before its first commit.
