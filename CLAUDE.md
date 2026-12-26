@@ -23,7 +23,7 @@ Walnut leg base for an 86" DWR Reid sofa, modelled in Autodesk Fusion with the f
 - Installed at project scope from the GitHub marketplace `brio50/fusion-workshop`. The marketplace is declared at user scope, so every project on this computer shares it; removing it also uninstalls the plugin. Docs: https://brio50.github.io/fusion-workshop/.
 - Claude Code runs a cached copy of the installed version. To take a newer release: `claude plugin update fusion-workshop@fusion-workshop`, then restart.
 - `.claude/settings.json` enables it and pre-allows `mcp__plugin_fusion-workshop_autodesk-fusion__fusion_mcp_read`; `fusion_mcp_execute` asks every time.
-- The plugin declares the `autodesk-fusion` server at `${FUSION_MCP_URL:-http://127.0.0.1:27182/mcp}`.
+- The plugin declares the `autodesk-fusion` server at its setting `fusion_mcp_url`, by default `http://127.0.0.1:27182/mcp`.
 
 ### The design model
 
